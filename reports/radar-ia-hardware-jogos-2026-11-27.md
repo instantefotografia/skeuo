@@ -1,26 +1,26 @@
-# O teu radar: IA, hardware e jogos
+# O mapa de partida: da IA aos jogos
 
-## A edição de estreia
+## Porquê a Skeuo
 
-Este é o mapa editorial da revista. A ideia é acompanhar mudanças concretas em IA e modelos, descobrir o que já corre em computadores pessoais, perceber como a indústria se move e manter jogos e Linux no mesmo radar.
+Quase tudo o que é novo traz consigo formas antigas. A Skeuo nasce para acompanhar essa passagem com atenção ao concreto. Esta primeira edição desenha o território: o que muda em IA e nos modelos, o que já corre num computador pessoal e como a indústria se move, com jogos e Linux no mesmo radar.
 
-### As linhas desta revista
+### Seis frentes
 
-**Modelos e agentes.** OpenAI, Anthropic, Qwen, Nous Research e Hermes, acompanhados pelos anúncios originais, documentação, repositórios e cartões dos modelos. Jev e Laya entram como modelos de decisões estruturadas; Laya é uma alternativa independente de pesos abertos, não uma edição oficial de Jev.
+**Modelos e agentes.** OpenAI, Anthropic, Qwen, Nous Research e Hermes, acompanhados a partir dos anúncios originais, da documentação, dos repositórios e dos cartões dos modelos. Jev e Laya entram como modelos de decisões estruturadas; Laya é uma alternativa independente de pesos abertos, não uma edição oficial de Jev.
 
-**IA no computador de casa.** Modelos locais, quantização, RAM e VRAM, GPU, consumo elétrico e ferramentas como llama.cpp, Ollama e LM Studio. Uma demonstração de um modelo só é útil quando sabemos qual era o hardware, o formato e o contexto do teste.
+**IA no teu computador.** Modelos locais, quantização, RAM e VRAM, GPU, consumo elétrico e ferramentas como llama.cpp, Ollama e LM Studio. Uma demonstração de um modelo só é útil se soubermos o hardware, o formato e o contexto do teste.
 
-**Omarchy e Linux.** A evolução do sistema de DHH, os projetos que o suportam, drivers, jogos e experiências reais com Proton. Para decisões de compatibilidade, a data do relato e a versão do Proton contam.
+**Omarchy e Linux.** A evolução do sistema de DHH, os projetos que o sustentam, drivers, jogos e experiências reais com Proton. Em decisões de compatibilidade, contam a data de cada relato e a versão do Proton.
 
-**Empresas e mercados.** Resultados, investimento em centros de dados, procura de chips, energia e memória. Os comunicados e relatórios das empresas são a base; a imprensa e analistas ajudam a interpretar. Os movimentos da bolsa serão apresentados como contexto, não como instruções de investimento.
+**Empresas e mercados.** Resultados, investimento em centros de dados, procura de chips, energia e memória. A base são os comunicados e relatórios das empresas; a imprensa e os analistas ajudam a interpretá-los. Os movimentos da bolsa aparecem como contexto, não como instruções de investimento.
 
-**Hardware e preços.** Comparações de GPU e RAM nas lojas portuguesas, com referências europeias quando ajudarem. Preços de contrato de DRAM e preços de retalho são medidas diferentes.
+**Hardware e preços.** Comparações de GPU e RAM nas lojas portuguesas, com referências europeias quando ajudarem. Preços de contrato de DRAM e preços de retalho são medidas diferentes, e não se misturam.
 
-**Jogos.** RPG, FPS e estratégia, lançamentos, clássicos como *Rise of Nations* e *Age of Empires*, mods e compatibilidade em Linux.
+**Jogos.** RPG, FPS e estratégia: lançamentos, clássicos como *Rise of Nations* e *Age of Empires*, mods e compatibilidade em Linux.
 
-## Um núcleo curto para começar
+## Por onde começar a ler
 
-| Tema | Fontes de partida |
+| Frente | Onde ir à fonte |
 |---|---|
 | Laboratórios e modelos | [OpenAI News](https://openai.com/news/), [Anthropic News](https://www.anthropic.com/news), [Qwen no Hugging Face](https://huggingface.co/Qwen) |
 | Hermes | [Documentação](https://hermes-agent.nousresearch.com/docs/) e [GitHub](https://github.com/NousResearch/hermes-agent) |
@@ -29,13 +29,13 @@ Este é o mapa editorial da revista. A ideia é acompanhar mudanças concretas e
 | Omarchy | [Site](https://omarchy.org/) e [GitHub](https://github.com/omacom/omarchy) |
 | Análise técnica | [Simon Willison](https://simonwillison.net/), [Interconnects](https://www.interconnects.ai/), [Latent Space](https://latent.space/) |
 | Empresas e chips | [Relações com investidores da NVIDIA](https://investor.nvidia.com/), [SEC EDGAR](https://www.sec.gov/edgar/search/), [SemiAnalysis](https://semianalysis.com/) |
-| Preços locais | [KuantoKusta](https://www.kuantokusta.pt/), [Geizhals EU](https://geizhals.eu/) |
+| Preços em Portugal e na Europa | [KuantoKusta](https://www.kuantokusta.pt/), [Geizhals EU](https://geizhals.eu/) |
 | Testes de hardware | [GamersNexus](https://gamersnexus.net/), [TechSpot](https://www.techspot.com/), [Phoronix](https://www.phoronix.com/) |
 | Jogos em Linux | [GamingOnLinux](https://www.gamingonlinux.com/), [ProtonDB](https://www.protondb.com/), [Are We Anti-Cheat Yet?](https://areweanticheatyet.com/) |
 | Estratégia e clássicos | [Age of Empires News](https://www.ageofempires.com/news/), [Rise of Nations na Steam](https://store.steampowered.com/app/287450/Rise_of_Nations_Extended_Edition/), [ModDB](https://www.moddb.com/games/rise-of-nations) |
 
-## Como ler as próximas edições
+## O que esperar das próximas edições
 
-Cada relatório deve começar pelo que mudou e por que vale a tua atenção. As ligações levam à origem. Anúncios oficiais, análise independente e relatos de comunidade são identificados como tipos diferentes de evidência. Quando os dados forem incompletos ou os resultados divergirem, isso fica explícito.
+Cada edição abre com o que mudou e com a razão por que merece a tua atenção. As ligações levam à origem. Anúncios oficiais, análise independente e relatos da comunidade são assinalados como tipos diferentes de evidência. Quando os dados estiverem incompletos ou os resultados não coincidirem, dizemo-lo.
 
-O arquivo crescerá por edições, para poderes abrir um assunto específico no computador ou no telemóvel e enviar a ligação a outra pessoa.
+O arquivo cresce edição a edição: podes abrir um assunto específico no computador ou no telemóvel e enviar a ligação a quem quiseres.
