@@ -1,6 +1,6 @@
-# Fieldnotes
+# Skeuo
 
-Uma revista pessoal para acompanhar IA, computação local, Omarchy, hardware, mercados e jogos em Linux.
+Uma revista pessoal sobre tecnologias emergentes, observadas através das ideias e ferramentas que lhes deram forma. Tagline: “Old forms. New futures.”
 
 ## Desenvolvimento
 
