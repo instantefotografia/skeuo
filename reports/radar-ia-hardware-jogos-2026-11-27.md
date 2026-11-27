@@ -1,26 +1,26 @@
-# O mapa de partida: da IA aos jogos
+# O que a Skeuo vai acompanhar
 
-## Porquê a Skeuo
+## Temas e fontes
 
-Quase tudo o que é novo traz consigo formas antigas. A Skeuo nasce para acompanhar essa passagem com atenção ao concreto. Esta primeira edição desenha o território: o que muda em IA e nos modelos, o que já corre num computador pessoal e como a indústria se move, com jogos e Linux no mesmo radar.
+A Skeuo acompanha mudanças em IA e computadores pessoais, além do Linux, dos mercados, do hardware e dos jogos. Esta edição apresenta os temas da revista e as fontes que vamos seguir.
 
-### Seis frentes
+### Temas que vamos seguir
 
-**Modelos e agentes.** OpenAI, Anthropic, Qwen, Nous Research e Hermes, acompanhados a partir dos anúncios originais, da documentação, dos repositórios e dos cartões dos modelos. Jev e Laya entram como modelos de decisões estruturadas; Laya é uma alternativa independente de pesos abertos, não uma edição oficial de Jev.
+**Modelos e agentes.** Acompanhamos OpenAI, Anthropic, Qwen, Nous Research e Hermes pelos anúncios, documentação, repositórios e fichas dos modelos. Jev e Laya são modelos de decisões estruturadas. Laya é uma alternativa independente, com pesos abertos, e não uma edição oficial de Jev.
 
-**IA no teu computador.** Modelos locais, quantização, RAM e VRAM, GPU, consumo elétrico e ferramentas como llama.cpp, Ollama e LM Studio. Uma demonstração de um modelo só é útil se soubermos o hardware, o formato e o contexto do teste.
+**IA no teu computador.** Modelos locais, quantização, RAM e VRAM, GPU, consumo elétrico e ferramentas como llama.cpp, Ollama e LM Studio. Para avaliar uma demonstração, precisamos de saber o hardware, o formato do modelo e o contexto do teste.
 
-**Omarchy e Linux.** A evolução do sistema de DHH, os projetos que o sustentam, drivers, jogos e experiências reais com Proton. Em decisões de compatibilidade, contam a data de cada relato e a versão do Proton.
+**Omarchy e Linux.** Acompanhamos a evolução do sistema de DHH, os projetos que o sustentam, drivers, jogos e experiências com Proton. Os relatos de compatibilidade devem indicar a data e a versão do Proton.
 
-**Empresas e mercados.** Resultados, investimento em centros de dados, procura de chips, energia e memória. A base são os comunicados e relatórios das empresas; a imprensa e os analistas ajudam a interpretá-los. Os movimentos da bolsa aparecem como contexto, não como instruções de investimento.
+**Empresas e mercados.** Seguimos resultados, investimentos em centros de dados e procura de chips, energia e memória. Usamos comunicados e relatórios das empresas como fontes e recorremos à imprensa e a analistas para os interpretar. Comentamos a bolsa como contexto, sem recomendações de investimento.
 
-**Hardware e preços.** Comparações de GPU e RAM nas lojas portuguesas, com referências europeias quando ajudarem. Preços de contrato de DRAM e preços de retalho são medidas diferentes, e não se misturam.
+**Hardware e preços.** Comparamos preços de GPU e RAM nas lojas portuguesas, recorrendo a referências europeias quando ajudam. Mantemos os preços de contrato da DRAM separados dos preços de retalho.
 
-**Jogos.** RPG, FPS e estratégia: lançamentos, clássicos como *Rise of Nations* e *Age of Empires*, mods e compatibilidade em Linux.
+**Jogos.** Acompanhamos RPG, FPS e estratégia, incluindo lançamentos, clássicos como *Rise of Nations* e *Age of Empires*, mods e compatibilidade em Linux.
 
 ## Por onde começar a ler
 
-| Frente | Onde ir à fonte |
+| Tema | Fontes |
 |---|---|
 | Laboratórios e modelos | [OpenAI News](https://openai.com/news/), [Anthropic News](https://www.anthropic.com/news), [Qwen no Hugging Face](https://huggingface.co/Qwen) |
 | Hermes | [Documentação](https://hermes-agent.nousresearch.com/docs/) e [GitHub](https://github.com/NousResearch/hermes-agent) |
@@ -36,6 +36,6 @@ Quase tudo o que é novo traz consigo formas antigas. A Skeuo nasce para acompan
 
 ## O que esperar das próximas edições
 
-Cada edição abre com o que mudou e com a razão por que merece a tua atenção. As ligações levam à origem. Anúncios oficiais, análise independente e relatos da comunidade são assinalados como tipos diferentes de evidência. Quando os dados estiverem incompletos ou os resultados não coincidirem, dizemo-lo.
+Cada edição começa pela mudança e pelas suas consequências. Ligamos anúncios aos documentos de origem e distinguimos a análise da imprensa dos relatos da comunidade. Se faltarem dados ou as fontes divergirem, explicamos o que ainda não sabemos.
 
-O arquivo cresce edição a edição: podes abrir um assunto específico no computador ou no telemóvel e enviar a ligação a quem quiseres.
+O arquivo está organizado por tema. Lê no computador ou no telemóvel e partilha a ligação com quem quiseres.
