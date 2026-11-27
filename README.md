@@ -16,11 +16,11 @@ Os relatórios publicados ficam em `reports/` em Markdown. Atualiza também `rep
 
 ## Plano editorial e operação do Alfred
 
-**Responsável pela manutenção diária:** Alfred, agente Hermes que corre 24/7 numa VPS. Este plano serve de instrução para a futura implementação do fluxo automatizado. A primeira investigação e os artigos de estreia serão preparados antes da passagem da rotina diária ao Alfred.
+**Responsável editorial e operacional:** Alfred, agente Hermes que corre 24/7 numa VPS. O Alfred faz a primeira investigação, escreve e publica os artigos de estreia e, a partir daí, mantém a revista diariamente. A página publicada é a mesma para o utilizador e para o público: não existe uma fila de aprovação pessoal antes de publicar.
 
 ### Investigação de estreia
 
-Fazer uma pesquisa de referência sobre as seis áreas da Skeuo:
+O Alfred faz uma investigação de referência sobre as seis áreas da Skeuo:
 
 1. IA, modelos e agentes.
 2. IA local, quantização e hardware pessoal.
@@ -29,7 +29,7 @@ Fazer uma pesquisa de referência sobre as seis áreas da Skeuo:
 5. Hardware e preços em Portugal, com referências europeias quando úteis.
 6. Jogos em Linux, incluindo estratégia e clássicos.
 
-Usar como janela inicial as notícias dos 30 dias anteriores à pesquisa, acrescentando até seis meses de contexto quando uma história o exigir. Publicar um panorama e vários artigos focados nas histórias com fontes suficientes e maior relevância. Não forçar um artigo por tema. Ligar as afirmações às fontes e distinguir anúncios oficiais, análise independente e relatos da comunidade. Indicar datas e explicar quando os dados forem incompletos ou divergirem.
+Usar como janela inicial as notícias dos 30 dias anteriores à pesquisa, acrescentando até seis meses de contexto quando uma história o exigir. Publicar um panorama e vários artigos focados nas histórias com fontes suficientes e maior relevância. Não forçar um artigo por tema. Ligar as afirmações às fontes e distinguir anúncios oficiais, análise independente e relatos da comunidade. Indicar datas e explicar quando os dados forem incompletos ou divergirem. O Alfred confirma as alegações nas fontes antes de publicar.
 
 ### Formatos recorrentes
 
@@ -38,40 +38,40 @@ Usar como janela inicial as notícias dos 30 dias anteriores à pesquisa, acresc
 
 Todos os textos devem ser fáceis de ler no telemóvel e partilhar. Cada artigo publicado tem título, resumo, data, tema, tempo de leitura e ligações para as fontes.
 
-### Rotina diária prevista para o Alfred
+### Rotina diária do Alfred
 
 1. Recolher novidades nas fontes catalogadas, privilegiando páginas oficiais, RSS, anúncios, documentação, repositórios e publicações de investigação. Usar fontes secundárias para contexto e a comunidade como sinal, identificando cada tipo de fonte.
 2. Registar a data do acontecimento e da publicação, eliminar duplicados e selecionar o que interessa aos temas da Skeuo.
 3. Investigar as histórias selecionadas e associar cada afirmação factual à respetiva fonte.
-4. Preparar o resumo diário e, quando houver material suficiente, rascunhos de artigos de fundo.
+4. Preparar e publicar o resumo diário e, quando houver material suficiente, artigos de fundo.
 5. Rever o copy com Claude Code CLI e `claude-opus-5-5`, aplicando também os princípios do [Humanizer](https://github.com/blader/humanizer): cortar fórmulas e repetições sem alterar factos, nomes ou ligações.
 6. Atualizar os ficheiros Markdown e `reports.json`, verificar o resultado e publicar através de `main`, que aciona o deploy da Vercel.
 
-Se uma alegação não puder ser confirmada, se as fontes se contradisserem ou se uma fonte estiver indisponível, o Alfred deve deixar a peça em rascunho e explicar a dúvida. Não deve apresentar uma inferência como facto. Para preços, indicar moeda, região, loja e momento da consulta. Para ações e mercados, informar sem dar recomendações de investimento.
+Se uma alegação não puder ser confirmada, se as fontes se contradisserem ou se uma fonte estiver indisponível, o Alfred não a apresenta como facto: retira-a, qualifica a incerteza com clareza ou exclui a peça até existir evidência suficiente. Publica o restante material verificado sem esperar por aprovação do utilizador. Para preços, indicar moeda, região, loja e momento da consulta. Para ações e mercados, informar sem dar recomendações de investimento.
 
 ### Fontes e preparação técnica
 
 Antes de ativar a rotina, criar um catálogo de fontes com tema, nome, URL, tipo de evidência, método de recolha e frequência. Configurar a execução diária segundo o fuso `Europe/Lisbon`, recolha incremental e deduplicação por URL e conteúdo. Confirmar que o Alfred tem acesso ao GitHub e que a VPS consegue executar o Claude Code CLI com o modelo pedido; não presumir que essas ferramentas ou credenciais já estão configuradas.
 
-O site atual é estático e usa `reports.json` como índice. O plano inicial não exige uma base de dados. Se for útil, criar uma área de rascunhos separada dos artigos publicados. Validar o índice, as ligações e os metadados antes de publicar.
+O site atual é estático e usa `reports.json` como índice. O plano inicial não exige uma base de dados. O Alfred pode manter notas de trabalho privadas na VPS, mas não deve criar uma etapa em que o utilizador tenha de rever ou aprovar cada artigo. Validar o índice, as ligações e os metadados antes de publicar.
 
-### Entrada em produção
+### Publicação autónoma
 
-1. Preparar a investigação de estreia e publicar os primeiros artigos.
-2. Fazer o Alfred executar a rotina em modo de rascunho durante um período de calibração.
-3. Rever as recolhas, fontes, relevância e copy; ajustar os critérios editoriais.
-4. Só depois ativar a publicação automática das peças que cumpram os critérios. Dúvidas e falhas ficam em rascunho para revisão.
+1. O Alfred conclui a investigação de estreia, aplica as verificações editoriais e publica o panorama e os artigos na versão pública.
+2. Nas execuções diárias, o Alfred recolhe, seleciona, investiga, escreve, verifica e publica sem pedir aprovação pessoal.
+3. O utilizador pode dar feedback quando quiser; esse feedback orienta edições futuras, mas não é uma condição para a publicação diária.
+4. Se uma falha técnica impedir o deploy ou o acesso ao GitHub, o Alfred comunica o bloqueio. Se não houver notícias relevantes, não publica um resumo de enchimento.
 
 ## Rotina de escrita
 
-Cada novo relatório segue estes passos, por esta ordem. O autor escreve e responde pelo texto; a revisão por modelo é uma etapa de edição, não de autoria.
+Cada novo relatório segue estes passos, por esta ordem. O Alfred escreve e responde pelo texto; a revisão por modelo é uma etapa de edição, não de autoria. O utilizador não tem de rever nem aprovar o artigo antes da publicação.
 
 1. **Escrever o rascunho** em `reports/<slug>.md` e preparar o copy associado: título e resumo (`title` e `dek`) em `reports.json` e, se mudarem, os textos de apresentação da página em `index.html`.
 2. **Rever com o Claude Code CLI antes de publicar.** O rascunho e o copy associado têm de ser revistos com `--model claude-opus-5-5`. A revisão melhora clareza, ritmo e voz, preservando alegações e ligações; não acrescenta factos nem fontes e assinala dúvidas em vez de as resolver.
 3. **Aplicar a revisão de estilo Humanizer.** Cortar fórmulas, clichês e padrões repetitivos, incluindo travessões usados como conector universal. Manter uma construção quando ela expressa o sentido pretendido. O objetivo é clareza e voz própria, não contornar detetores de IA.
-4. **Confirmar os factos nas fontes primárias.** O autor verifica cada alteração com impacto factual e corrige ou rejeita as que não tenham evidência.
-5. **Rever o resultado final** com `git diff` e com a página aberta no browser.
-6. **Só depois publicar**, com push para `main`.
+4. **Confirmar os factos nas fontes primárias.** O Alfred verifica cada alegação e alteração factual; corrige ou remove o que não tiver evidência.
+5. **Rever o resultado final** com `git diff`, metadados, ligações e a página publicada ou uma captura local.
+6. **Publicar**, com push para `main`, sem uma aprovação pessoal pendente.
 
 Exemplo de revisão. O texto entra por stdin e `--tools ""` desativa as ferramentas, pelo que o modelo não lê nem altera ficheiros; o resultado aparece no terminal para o autor rever:
 
