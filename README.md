@@ -51,6 +51,8 @@ Se uma alegação não puder ser confirmada, se as fontes se contradisserem ou s
 
 ### Fontes e preparação técnica
 
+O catálogo operacional está em [`sources.json`](sources.json). Os passos de recolha incremental, controlo de duplicados, validação, publicação e confirmação do deploy estão em [`docs/operacao-editorial.md`](docs/operacao-editorial.md). A rotina diária está definida para as 09:00 no fuso `Europe/Lisbon`; o estado e a evidência de trabalho ficam fora do repositório.
+
 Antes de ativar a rotina, criar um catálogo de fontes com tema, nome, URL, tipo de evidência, método de recolha e frequência. Configurar a execução diária segundo o fuso `Europe/Lisbon`, recolha incremental e deduplicação por URL e conteúdo. Confirmar que o Alfred tem acesso ao GitHub e que a VPS consegue executar o Claude Code CLI com o modelo pedido; não presumir que essas ferramentas ou credenciais já estão configuradas.
 
 O site atual é estático e usa `reports.json` como índice. O plano inicial não exige uma base de dados. O Alfred pode manter notas de trabalho privadas na VPS, mas não deve criar uma etapa em que o utilizador tenha de rever ou aprovar cada artigo. Validar o índice, as ligações e os metadados antes de publicar.

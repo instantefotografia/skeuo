@@ -1,3 +1,96 @@
 [
-  {"slug":"radar-ia-hardware-jogos-2026-11-27","title":"O que a Skeuo vai acompanhar","dek":"Um guia de fontes sobre IA e modelos, computação local, Linux, mercados, hardware e jogos.","date":"2026-11-27","category":"Panorama","readTime":"8 min","file":"reports/radar-ia-hardware-jogos-2026-11-27.md","featured":true}
+  {
+    "slug": "panorama-novembro-2026",
+    "title": "Novembro de 2026: agentes à distância, modelos locais e o custo do hardware",
+    "dek": "Os anúncios de novembro nas seis áreas da Skeuo, a partir das fontes primárias.",
+    "date": "2026-11-28",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Modelos",
+      "Computação local",
+      "Omarchy e Linux",
+      "Empresas e mercados",
+      "Hardware",
+      "Jogos"
+    ],
+    "readTime": "3 min",
+    "file": "reports/panorama-novembro-2026.md",
+    "featured": true
+  },
+  {
+    "slug": "agentes-remotos-ia-local",
+    "title": "O agente pode ficar noutra máquina enquanto levas o portátil",
+    "dek": "O controlo remoto do Bionic separa a interface da máquina anfitriã. A cache continua a ter limites.",
+    "date": "2026-11-28",
+    "category": "Computação local",
+    "tags": [
+      "IA"
+    ],
+    "readTime": "2 min",
+    "file": "reports/agentes-remotos-ia-local.md",
+    "featured": false
+  },
+  {
+    "slug": "omarchy-46-modelos-locais-rc",
+    "title": "Omarchy 4.6.0-rc1 leva modelos locais ao painel de agentes",
+    "dek": "Um candidato a lançamento integra modelos locais e muda aplicações do desktop. Ainda não é a versão estável.",
+    "date": "2026-11-28",
+    "category": "Omarchy e Linux",
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
+    "readTime": "2 min",
+    "file": "reports/omarchy-46-modelos-locais-rc.md",
+    "featured": false
+  },
+  {
+    "slug": "proton-11-estrategia-classicos",
+    "title": "Proton 11.0-3 corrige Company of Heroes 3 e clássicos de Command & Conquer",
+    "dek": "As notas da Valve descrevem correções para Company of Heroes 3 e clássicos de Command & Conquer.",
+    "date": "2026-11-28",
+    "category": "Jogos",
+    "tags": [
+      "Omarchy e Linux"
+    ],
+    "readTime": "2 min",
+    "file": "reports/proton-11-estrategia-classicos.md",
+    "featured": false
+  },
+  {
+    "slug": "chips-memoria-infraestrutura-novembro",
+    "title": "A procura de IA aparece nas contas e na organização da memória",
+    "dek": "Resultados da NVIDIA e AMD e uma demonstração da SK hynix, sem confundir períodos fiscais com datas de anúncio.",
+    "date": "2026-11-28",
+    "category": "Empresas e mercados",
+    "tags": [
+      "Hardware",
+      "IA"
+    ],
+    "readTime": "2 min",
+    "file": "reports/chips-memoria-infraestrutura-novembro.md",
+    "featured": false
+  },
+  {
+    "slug": "hardware-portugal-primeiro-registo-precos",
+    "title": "Hardware em Portugal: o primeiro registo de preços",
+    "dek": "Uma fotografia de preços e stock numa loja portuguesa. Ainda não é uma comparação de mercado.",
+    "date": "2026-11-28",
+    "category": "Hardware",
+    "tags": [],
+    "readTime": "2 min",
+    "file": "reports/hardware-portugal-primeiro-registo-precos.md",
+    "featured": false
+  },
+  {
+    "slug": "radar-ia-hardware-jogos-2026-11-27",
+    "title": "O que a Skeuo vai acompanhar",
+    "dek": "Um guia de fontes sobre IA e modelos, computação local, Linux, mercados, hardware e jogos.",
+    "date": "2026-11-27",
+    "category": "Panorama",
+    "readTime": "8 min",
+    "file": "reports/radar-ia-hardware-jogos-2026-11-27.md",
+    "featured": false
+  }
 ]

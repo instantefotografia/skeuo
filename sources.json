@@ -1,0 +1,200 @@
+[
+  {
+    "id": "openai",
+    "theme": "IA, modelos e agentes",
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "anthropic",
+    "theme": "IA, modelos e agentes",
+    "name": "Anthropic News",
+    "url": "https://www.anthropic.com/news",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "qwen",
+    "theme": "IA, modelos e agentes",
+    "name": "Qwen no Hugging Face",
+    "url": "https://huggingface.co/api/models?author=Qwen&sort=lastModified&limit=20",
+    "evidence_type": "primary_official",
+    "method": "JSON",
+    "frequency": "daily"
+  },
+  {
+    "id": "hermes",
+    "theme": "IA, modelos e agentes",
+    "name": "Hermes releases",
+    "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=10",
+    "evidence_type": "primary_official",
+    "method": "JSON",
+    "frequency": "daily"
+  },
+  {
+    "id": "lmstudio",
+    "theme": "IA local",
+    "name": "LM Studio Blog",
+    "url": "https://lmstudio.ai/blog",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "ollama",
+    "theme": "IA local",
+    "name": "Ollama Blog",
+    "url": "https://ollama.com/blog",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "llamacpp",
+    "theme": "IA local",
+    "name": "llama.cpp releases",
+    "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=10",
+    "evidence_type": "primary_official",
+    "method": "JSON",
+    "frequency": "daily"
+  },
+  {
+    "id": "omarchy",
+    "theme": "Omarchy e Linux",
+    "name": "Omarchy News",
+    "url": "https://omarchy.org/news/",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "omarchy-releases",
+    "theme": "Omarchy e Linux",
+    "name": "Omarchy releases",
+    "url": "https://api.github.com/repos/omacom/omarchy/releases?per_page=10",
+    "evidence_type": "primary_official",
+    "method": "JSON",
+    "frequency": "daily"
+  },
+  {
+    "id": "mesa",
+    "theme": "Omarchy e Linux",
+    "name": "Mesa release notes",
+    "url": "https://docs.mesa3d.org/relnotes.html",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "nvidia",
+    "theme": "Empresas, chips, energia, memória e mercados",
+    "name": "NVIDIA News",
+    "url": "https://nvidianews.nvidia.com/news",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "amd",
+    "theme": "Empresas, chips, energia, memória e mercados",
+    "name": "AMD investor releases",
+    "url": "https://ir.amd.com/news-events/press-releases",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "skhynix",
+    "theme": "Empresas, chips, energia, memória e mercados",
+    "name": "SK hynix Newsroom",
+    "url": "https://news.skhynix.com/en/",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "edp",
+    "theme": "Empresas, chips, energia, memória e mercados",
+    "name": "EDP investors",
+    "url": "https://www.edp.com/en/investors",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "globaldata-gpu",
+    "theme": "Hardware e preços em Portugal",
+    "name": "Globaldata RTX 5070",
+    "url": "https://www.globaldata.pt/componentes/placas-graficas/placas-graficas-nvidia/geforce-rtx-5070",
+    "evidence_type": "primary_retailer",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "globaldata-ram",
+    "theme": "Hardware e preços em Portugal",
+    "name": "Globaldata DDR5-6000",
+    "url": "https://www.globaldata.pt/componentes/memorias-ram/memorias-ddr5/ddr5-6000-mhz",
+    "evidence_type": "primary_retailer",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "alternate-gpu",
+    "theme": "Hardware e preços em Portugal",
+    "name": "ALTERNATE Alemanha RTX 5070",
+    "url": "https://www.alternate.de/Grafikkarten/NVIDIA-Grafikkarten/RTX-5070",
+    "evidence_type": "primary_retailer",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "proton",
+    "theme": "Jogos em Linux",
+    "name": "Valve Proton releases",
+    "url": "https://api.github.com/repos/ValveSoftware/Proton/releases?per_page=10",
+    "evidence_type": "primary_official",
+    "method": "JSON",
+    "frequency": "daily"
+  },
+  {
+    "id": "scummvm",
+    "theme": "Jogos em Linux",
+    "name": "ScummVM News",
+    "url": "https://www.scummvm.org/news/",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "openttd",
+    "theme": "Jogos em Linux",
+    "name": "OpenTTD News",
+    "url": "https://www.openttd.org/news/",
+    "evidence_type": "primary_official",
+    "method": "HTML",
+    "frequency": "daily"
+  },
+  {
+    "id": "simon",
+    "theme": "IA, modelos e agentes",
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/atom/everything/",
+    "evidence_type": "independent_analysis",
+    "method": "Atom",
+    "frequency": "daily"
+  },
+  {
+    "id": "localllama",
+    "theme": "IA local",
+    "name": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/new/.rss",
+    "evidence_type": "community_signal",
+    "method": "RSS",
+    "frequency": "daily"
+  }
+]
