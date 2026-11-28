@@ -19,6 +19,17 @@
     "featured": true
   },
   {
+    "slug": "hermes-0235-distribuicao",
+    "title": "Hermes Agent 0.23.5: a atualização depende de como o instalaste",
+    "dek": "Uma versão de manutenção para CLI, Store e Docker. O desktop instalado por .exe ou .dmg espera pelo próximo pacote.",
+    "date": "2026-11-28",
+    "category": "IA",
+    "tags": [],
+    "readTime": "2 min",
+    "file": "reports/hermes-0235-distribuicao.md",
+    "featured": false
+  },
+  {
     "slug": "agentes-remotos-ia-local",
     "title": "O agente pode ficar noutra máquina enquanto levas o portátil",
     "dek": "O controlo remoto do Bionic separa a interface da máquina anfitriã. A cache continua a ter limites.",
