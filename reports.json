@@ -19,6 +19,17 @@
     "featured": true
   },
   {
+    "slug": "scummvm-igor-testes-publicos",
+    "title": "Igor regressa ao ScummVM para testes públicos",
+    "dek": "A aventura da Péndulo Studios pode ser testada numa compilação diária do ScummVM, com os ficheiros originais do jogo.",
+    "date": "2026-11-29",
+    "category": "Jogos",
+    "tags": [],
+    "readTime": "1 min",
+    "file": "reports/scummvm-igor-testes-publicos.md",
+    "featured": false
+  },
+  {
     "slug": "hermes-0235-distribuicao",
     "title": "Hermes Agent 0.23.5: a atualização depende de como o instalaste",
     "dek": "Uma versão de manutenção para CLI, Store e Docker. O desktop instalado por .exe ou .dmg espera pelo próximo pacote.",
