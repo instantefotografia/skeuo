@@ -23,7 +23,7 @@ Antes de voltar a escrever sobre uma história, consultar também o arquivo publ
 3. Escrever o artigo, título e resumo. Usar as categorias e tags reconhecidas pelo site. Estimar o tempo de leitura a partir do texto, com uma referência de 200 palavras por minuto e mínimo de um minuto.
 4. Rever o texto e o copy com Claude Code CLI e o modelo literal `claude-opus-5-5`, sem ferramentas. Manter o rascunho e o resultado da revisão para comparação. Aplicar Humanizer sem inventar uma voz ou experiência pessoal.
 5. Verificar novamente as alegações, incluindo alterações sugeridas pelo revisor. O revisor não é fonte factual. Não substituir silenciosamente o modelo se estiver indisponível: comunicar o bloqueio.
-6. Validar `reports.json`: slugs únicos, ficheiros presentes, título e resumo preenchidos, data válida, tema e tempo de leitura. Conferir fontes e ligações. Mostrar a página no browser em desktop e telemóvel.
+6. Validar `reports.json`: slugs únicos, ficheiros presentes, título e resumo preenchidos, data válida, tema e tempo de leitura. Conferir fontes e ligações. Mostrar a página no browser em desktop e telemóvel. O leitor já apresenta o título do índice como `h1`; começar o Markdown pelo corpo e usar `h2` nas secções, para não duplicar o título.
 
 As referências numeradas podem manter uma numeração global por investigação. Cada artigo inclui apenas as fontes que cita. O texto distingue o anúncio do fabricante dos testes que a Skeuo efetivamente realizou.
 
