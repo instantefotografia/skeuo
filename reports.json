@@ -19,6 +19,17 @@
     "featured": true
   },
   {
+    "slug": "radar-2026-12-02-hermes-aws-infraestrutura",
+    "title": "Hermes 0.23.6 e mais infraestrutura para agentes na AWS",
+    "dek": "Plugins e memória no Hermes, novos acessos no Bedrock e anúncios da NVIDIA, AMD e HPE. O que está disponível e o que ainda vem a caminho.",
+    "date": "2026-12-02",
+    "category": "Panorama",
+    "tags": ["IA", "Empresas e mercados"],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-02-hermes-aws-infraestrutura.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-01-omarchy-openttd-nvidia",
     "title": "Omarchy e OpenTTD avançam nos testes; NVIDIA anuncia mais capacidade em Israel",
     "dek": "O que muda no Omarchy 4.6.0-rc2 e no OpenTTD 16.0-RC2, e o que a NVIDIA anunciou para infraestrutura e controlo de acesso.",
