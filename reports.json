@@ -19,12 +19,30 @@
     "featured": true
   },
   {
+    "slug": "radar-2026-12-03-dots-omarchy-criptografia",
+    "title": "Dots na Europa, novo arranque no Omarchy e criptografia pós-quântica",
+    "dek": "O alargamento dos assistentes da OpenAI, os cuidados com o Omarchy RC3 e o que diz a declaração sobre criptografia pós-quântica.",
+    "date": "2026-12-03",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Omarchy e Linux",
+      "Jogos"
+    ],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-03-dots-omarchy-criptografia.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-02-hermes-aws-infraestrutura",
     "title": "Hermes 0.23.6 e mais infraestrutura para agentes na AWS",
     "dek": "Plugins e memória no Hermes, novos acessos no Bedrock e anúncios da NVIDIA, AMD e HPE. O que está disponível e o que ainda vem a caminho.",
     "date": "2026-12-02",
     "category": "Panorama",
-    "tags": ["IA", "Empresas e mercados"],
+    "tags": [
+      "IA",
+      "Empresas e mercados"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-02-hermes-aws-infraestrutura.md",
     "featured": false
