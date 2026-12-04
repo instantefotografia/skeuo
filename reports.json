@@ -19,6 +19,20 @@
     "featured": true
   },
   {
+    "slug": "radar-2026-12-04-qwen4-llamacpp-alinhamento",
+    "title": "Qwen4 chega ao llama.cpp; OpenAI explica como avalia agentes",
+    "dek": "Pesos e integrações do Qwen4, novidades no llama.cpp 1.1.1 e os limites das avaliações de segurança.",
+    "date": "2026-12-04",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-04-qwen4-llamacpp-alinhamento.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-03-dots-omarchy-criptografia",
     "title": "Dots na Europa, novo arranque no Omarchy e criptografia pós-quântica",
     "dek": "O alargamento dos assistentes da OpenAI, os cuidados com o Omarchy RC3 e o que diz a declaração sobre criptografia pós-quântica.",
