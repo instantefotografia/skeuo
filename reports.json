@@ -19,6 +19,19 @@
     "featured": true
   },
   {
+    "slug": "omarchy-segundo-concurso-plugins",
+    "title": "Station vence o segundo concurso de plugins do Omarchy",
+    "dek": "Os premiados incluem ferramentas para gerir o ambiente de trabalho, desbloquear a sessão e arrancar modelos locais. Sem testes da Skeuo.",
+    "date": "2026-12-05",
+    "category": "Omarchy e Linux",
+    "tags": [
+      "Computação local"
+    ],
+    "readTime": "1 min",
+    "file": "reports/omarchy-segundo-concurso-plugins.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-04-qwen4-llamacpp-alinhamento",
     "title": "Qwen4 chega ao llama.cpp; OpenAI explica como avalia agentes",
     "dek": "Pesos e integrações do Qwen4, novidades no llama.cpp 1.1.1 e os limites das avaliações de segurança.",
