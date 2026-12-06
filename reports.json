@@ -19,6 +19,20 @@
     "featured": true
   },
   {
+    "slug": "radar-2026-12-06-criptografia-omarchy-estavel",
+    "title": "OpenAI e Anthropic relatam fragilidades na criptografia; Omarchy 4.6.0 chega à versão final",
+    "dek": "As empresas não divulgam métodos e dizem antecipar a migração pós-quântica. O Omarchy 4.6.0 sai em versão final, com o mesmo aviso sobre o Secure Boot.",
+    "date": "2026-12-06",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Omarchy e Linux"
+    ],
+    "readTime": "2 min",
+    "file": "reports/radar-2026-12-06-criptografia-omarchy-estavel.md",
+    "featured": false
+  },
+  {
     "slug": "omarchy-segundo-concurso-plugins",
     "title": "Station vence o segundo concurso de plugins do Omarchy",
     "dek": "Os premiados incluem ferramentas para gerir o ambiente de trabalho, desbloquear a sessão e arrancar modelos locais. Sem testes da Skeuo.",
