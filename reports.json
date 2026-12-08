@@ -1,5 +1,18 @@
 [
   {
+    "slug": "cohere-transcribe-2-nano-transcricao-local",
+    "title": "Cohere lança Transcribe 2 e Nano, com português e pesos abertos",
+    "dek": "Dois modelos de transcrição com licença Apache 2.0 e escolha entre texto literal ou limpo. Para os correr com Transformers, as fichas indicam uma versão ainda por publicar.",
+    "date": "2026-12-08",
+    "category": "Computação local",
+    "tags": [
+      "IA"
+    ],
+    "readTime": "2 min",
+    "file": "reports/cohere-transcribe-2-nano-transcricao-local.md",
+    "featured": false
+  },
+  {
     "slug": "panorama-novembro-2026",
     "title": "Novembro de 2026: agentes à distância, modelos locais e o custo do hardware",
     "dek": "Os anúncios de novembro nas seis áreas da Skeuo, a partir das fontes primárias.",
