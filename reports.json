@@ -1,5 +1,20 @@
 [
   {
+    "slug": "radar-2026-12-09-hermes-earshot-claude-openttd",
+    "title": "Hermes chega à versão 1.0; Earshot leva a transcrição para o browser",
+    "dek": "O acesso ao computador no Hermes, a conversão do Transcribe 2 Nano para o browser, novas restrições de criptanálise no Claude e o OpenTTD 16.0-RC3.",
+    "date": "2026-12-09",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Computação local",
+      "Jogos"
+    ],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-09-hermes-earshot-claude-openttd.md",
+    "featured": false
+  },
+  {
     "slug": "cohere-transcribe-2-nano-transcricao-local",
     "title": "Cohere lança Transcribe 2 e Nano, com português e pesos abertos",
     "dek": "Dois modelos de transcrição com licença Apache 2.0 e escolha entre texto literal ou limpo. Para os correr com Transformers, as fichas indicam uma versão ainda por publicar.",
