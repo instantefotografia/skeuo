@@ -1,5 +1,16 @@
 [
   {
+    "slug": "radar-2026-12-10-omarchy-datasette-mesa",
+    "title": "Omarchy 4.6.1 corrige falhas gráficas; plugin leva modelos locais ao Datasette",
+    "dek": "Uma atualização de manutenção no Omarchy, um plugin alfa para usar llama.cpp no Datasette e correções para jogos no Mesa 26.3.2. Sem testes práticos da Skeuo.",
+    "date": "2026-12-10",
+    "category": "Panorama",
+    "tags": ["Omarchy e Linux", "Computação local", "Jogos"],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-10-omarchy-datasette-mesa.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-09-hermes-earshot-claude-openttd",
     "title": "Hermes chega à versão 1.0; Earshot leva a transcrição para o browser",
     "dek": "O acesso ao computador no Hermes, a conversão do Transcribe 2 Nano para o browser, novas restrições de criptanálise no Claude e o OpenTTD 16.0-RC3.",
