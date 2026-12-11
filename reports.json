@@ -1,5 +1,16 @@
 [
   {
+    "slug": "radar-2026-12-11-orjson-hermes-sqlite",
+    "title": "orjson tem falhas sem versão oficial corrigida; Hermes 1.0.2 repõe pacotes desktop",
+    "dek": "Um alerta de segurança numa biblioteca Python, novos pacotes do Hermes e migrações pela linha de comandos no sqlite-utils 4.3. Sem testes práticos da Skeuo.",
+    "date": "2026-12-11",
+    "category": "Panorama",
+    "tags": ["IA", "Computação local"],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-11-orjson-hermes-sqlite.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-10-omarchy-datasette-mesa",
     "title": "Omarchy 4.6.1 corrige falhas gráficas; plugin leva modelos locais ao Datasette",
     "dek": "Uma atualização de manutenção no Omarchy, um plugin alfa para usar llama.cpp no Datasette e correções para jogos no Mesa 26.3.2. Sem testes práticos da Skeuo.",
