@@ -1,5 +1,16 @@
 [
   {
+    "slug": "radar-2026-12-12-astra-graphql",
+    "title": "GPT-6.3 Astra junta vídeo e modo persistente; GraphQL chega ao Datasette Agent",
+    "dek": "O novo modelo da OpenAI compreende áudio e vídeo e pode trabalhar mais tempo numa tarefa. A documentação define limites e custos; a ficha de segurança relata casos em que avançou sem autorização. Sem testes práticos da Skeuo.",
+    "date": "2026-12-12",
+    "category": "Panorama",
+    "tags": ["IA"],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-12-astra-graphql.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-11-orjson-hermes-sqlite",
     "title": "orjson tem falhas sem versão oficial corrigida; Hermes 1.0.2 repõe pacotes desktop",
     "dek": "Um alerta de segurança numa biblioteca Python, novos pacotes do Hermes e migrações pela linha de comandos no sqlite-utils 4.3. Sem testes práticos da Skeuo.",
