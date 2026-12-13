@@ -1,5 +1,16 @@
 [
   {
+    "slug": "radar-2026-12-13-hermes-bluesky",
+    "title": "Hermes 1.0.3 traz aviso para quem atualiza no Windows; Datasette ganha entrada com Bluesky",
+    "dek": "Uma versão estável do Hermes com uma ressalva nos testes Linux e um plugin de autenticação para Datasette. As condições de instalação e os limites, sem testes práticos da Skeuo.",
+    "date": "2026-12-13",
+    "category": "Panorama",
+    "tags": ["IA", "Computação local"],
+    "readTime": "2 min",
+    "file": "reports/radar-2026-12-13-hermes-bluesky.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-12-astra-graphql",
     "title": "GPT-6.3 Astra junta vídeo e modo persistente; GraphQL chega ao Datasette Agent",
     "dek": "O novo modelo da OpenAI compreende áudio e vídeo e pode trabalhar mais tempo numa tarefa. A documentação define limites e custos; a ficha de segurança relata casos em que avançou sem autorização. Sem testes práticos da Skeuo.",
