@@ -1,5 +1,16 @@
 [
   {
+    "slug": "radar-2026-12-16-sprites-datasette",
+    "title": "Sprites 2.0 em disponibilidade geral; Datasette Agent ganha execução remota",
+    "dek": "Um plugin alfa corre Bash e Python na Fly.io, sem internet até aprovares. Os cuidados com dados e custos, e a extração de colunas no Datasette 1.0a49. Sem testes práticos da Skeuo.",
+    "date": "2026-12-16",
+    "category": "Panorama",
+    "tags": ["IA"],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-16-sprites-datasette.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-15-skydive-hermes-sqlite",
     "title": "Skydive chega ao Mac, mas não ao Pro em Portugal; Hermes e sqlite-utils atualizam",
     "dek": "Quem pode usar o novo assistente da OpenAI que controla o Mac, o cuidado ao atualizar o Hermes 1.0.4 no Windows e uma correção do sqlite-utils 4.4. Sem testes práticos da Skeuo.",
