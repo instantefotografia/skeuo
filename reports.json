@@ -1,11 +1,27 @@
 [
   {
+    "slug": "radar-2026-12-17-llamacpp-hermes-mhs",
+    "title": "llama.cpp 1.2.0 atualiza o chat local; Hermes corrige notificações móveis",
+    "dek": "O llama.cpp ganha suporte ao Cohere Transcribe 2.0; o Hermes 1.0.6 traz uma ressalva nos testes em Windows. Também nesta edição: MHS experimental e transformações preparadas pelo Datasette Agent. Sem testes práticos da Skeuo.",
+    "date": "2026-12-17",
+    "category": "Panorama",
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
+    "readTime": "3 min",
+    "file": "reports/radar-2026-12-17-llamacpp-hermes-mhs.md",
+    "featured": false
+  },
+  {
     "slug": "radar-2026-12-16-sprites-datasette",
     "title": "Sprites 2.0 em disponibilidade geral; Datasette Agent ganha execução remota",
     "dek": "Um plugin alfa corre Bash e Python na Fly.io, sem internet até aprovares. Os cuidados com dados e custos, e a extração de colunas no Datasette 1.0a49. Sem testes práticos da Skeuo.",
     "date": "2026-12-16",
     "category": "Panorama",
-    "tags": ["IA"],
+    "tags": [
+      "IA"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-16-sprites-datasette.md",
     "featured": false
@@ -16,7 +32,10 @@
     "dek": "Quem pode usar o novo assistente da OpenAI que controla o Mac, o cuidado ao atualizar o Hermes 1.0.4 no Windows e uma correção do sqlite-utils 4.4. Sem testes práticos da Skeuo.",
     "date": "2026-12-15",
     "category": "Panorama",
-    "tags": ["IA", "Computação local"],
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-15-skydive-hermes-sqlite.md",
     "featured": false
@@ -27,7 +46,10 @@
     "dek": "Uma versão estável do Hermes com uma ressalva nos testes Linux e um plugin de autenticação para Datasette. As condições de instalação e os limites, sem testes práticos da Skeuo.",
     "date": "2026-12-13",
     "category": "Panorama",
-    "tags": ["IA", "Computação local"],
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
     "readTime": "2 min",
     "file": "reports/radar-2026-12-13-hermes-bluesky.md",
     "featured": false
@@ -38,7 +60,9 @@
     "dek": "O novo modelo da OpenAI compreende áudio e vídeo e pode trabalhar mais tempo numa tarefa. A documentação define limites e custos; a ficha de segurança relata casos em que avançou sem autorização. Sem testes práticos da Skeuo.",
     "date": "2026-12-12",
     "category": "Panorama",
-    "tags": ["IA"],
+    "tags": [
+      "IA"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-12-astra-graphql.md",
     "featured": false
@@ -49,7 +73,10 @@
     "dek": "Um alerta de segurança numa biblioteca Python, novos pacotes do Hermes e migrações pela linha de comandos no sqlite-utils 4.3. Sem testes práticos da Skeuo.",
     "date": "2026-12-11",
     "category": "Panorama",
-    "tags": ["IA", "Computação local"],
+    "tags": [
+      "IA",
+      "Computação local"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-11-orjson-hermes-sqlite.md",
     "featured": false
@@ -60,7 +87,11 @@
     "dek": "Uma atualização de manutenção no Omarchy, um plugin alfa para usar llama.cpp no Datasette e correções para jogos no Mesa 26.3.2. Sem testes práticos da Skeuo.",
     "date": "2026-12-10",
     "category": "Panorama",
-    "tags": ["Omarchy e Linux", "Computação local", "Jogos"],
+    "tags": [
+      "Omarchy e Linux",
+      "Computação local",
+      "Jogos"
+    ],
     "readTime": "3 min",
     "file": "reports/radar-2026-12-10-omarchy-datasette-mesa.md",
     "featured": false
